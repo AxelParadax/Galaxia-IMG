@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galaxia De Amor</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <canvas id=c></canvas>
+  <div class=player>
+    <button id=play>▶️</button>
+    <div class=progress id=progress>
+      <div class=progress-bar id=progress-bar></div>
+    </div>
+    <div class=time id=time>0:00 / 0:00</div>
+  </div>
+  <audio id=audio loop>
+    <source
+      src="https://www.dropbox.com/scl/fi/qfv28rqu6b36jwusao4x4/Love.MP3?rlkey=ptjd053374f028aa4jfcfrfxn&st=1j0j51eo&raw=1"
+      type=audio/mpeg>
+  </audio>
+  <script src=https://cdn.jsdelivr.net/npm/three@0.148.0/build/three.min.js></script>
+  <script src="./script.js"></script>
+</body>
+</html>
